@@ -71,6 +71,25 @@ $("prev").onclick = () => show(Math.max(0, at - 1));
 $("next").onclick = () => show(Math.min(slides.length - 1, at + 1));
 addEventListener("resize", () => track.scrollTo({ left: slides[at].offsetLeft, behavior: "auto" }));
 
+// Pictures: on a weak signal a download can fail, and browsers do not try again by themselves. Retry up to 4 times.
+function retry(img) {
+  const n = +(img.dataset.tries || 0) + 1;
+  if (n > 4) return;
+  img.dataset.tries = n;
+  setTimeout(() => {
+    const again = u => u.split("?")[0] + "?try=" + n;
+    img.closest("picture")?.querySelectorAll("source").forEach(x => { x.srcset = again(x.getAttribute("srcset")); });
+    img.src = again(img.getAttribute("src"));
+  }, n * 1200);
+}
+for (const img of document.images) {
+  img.addEventListener("error", () => retry(img));
+  if (img.complete && img.currentSrc && !img.naturalWidth) retry(img);
+}
+// Fetch the gallery in the background once the page itself is ready, so swiping never waits
+const early = () => slides.forEach(s => { s.querySelector("img").loading = "eager"; });
+if (document.readyState === "complete") early(); else addEventListener("load", early);
+
 // Header: highlight the section on screen
 const links = [...document.querySelectorAll(".top nav a")];
 const spy = new IntersectionObserver(es => es.forEach(e => {
