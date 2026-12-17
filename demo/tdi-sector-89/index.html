@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>4 BHK floor in TDI, Sector 89 | Faridabad Real Estate 1</title>
+<meta name="description" content="Walk through a 4 BHK builder floor in TDI, Sector 89, Greater Faridabad. A 3D look-around tour.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141b26">
+<meta property="og:type" content="website">
+<meta property="og:title" content="4 BHK floor in TDI, Sector 89">
+<meta property="og:description" content="Walk through every room. A 3D look-around tour.">
+<meta property="og:image" content="https://friskydesigns.com/demo/tdi-sector-89/img/share.jpg">
+<meta property="og:url" content="https://friskydesigns.com/demo/tdi-sector-89/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#home"><img src="img/logo.webp" alt="" width="44" height="44"><span>Faridabad Real Estate 1</span></a>
+  <nav aria-label="Page sections">
+    <a href="#walk">Look around</a><a href="#details">Details</a><a href="#place">Location</a>
+  </nav>
+  <span class="draft">Sample</span>
+  <a class="btn gold topbook" href="#visit">Book a visit</a>
+</header>
+
+<main>
+  <section class="screen video film" id="home">
+    <img class="floor" src="img/backdrop.webp" alt="">
+    <div class="cover">
+      <img src="img/hero.webp" alt="3D view of the drawing room, with sofas, marble tables and a balcony window">
+    </div>
+    <div class="video-text">
+      <h1>Come in and walk around</h1>
+      <p>A 4 BHK builder floor in TDI, Sector 89, shown in 3D from the architect's plan.</p>
+      <a class="btn gold" href="#walk">Look around yourself</a>
+    </div>
+  </section>
+
+  <section class="screen tour" id="walk" aria-label="Look around the home">
+    <canvas tabindex="0" role="img" aria-label="360 degree view of the room. Drag, or use the left and right arrow keys, to look around."></canvas>
+    <div class="spots"></div>
+    <div class="tour-head"><h2 id="stopname">Entrance</h2><p id="stopline" role="status"></p></div>
+    <div class="map"></div>
+    <p class="hint" id="hint">Drag to look around. Tap a gold circle to move.</p>
+    <div class="rooms" id="rooms" role="group" aria-label="Go to a room"></div>
+    <p class="tour-load">Loading the room</p>
+  </section>
+
+  <section class="screen details" id="details">
+    <h2 class="sr">Details</h2>
+    <div class="big">
+      <p><b>4</b> bedrooms, 4 baths</p>
+      <p><b>514</b> sq. yard plot</p>
+    </div>
+    <dl>
+      <div><dt>Address</dt><dd>TDI, Sector 89</dd></div>
+      <div><dt>Price</dt><dd class="tbc">Jay to confirm</dd></div>
+      <div><dt>Floor area</dt><dd class="tbc">Jay to confirm</dd></div>
+      <div><dt>Balconies</dt><dd>Front, rear and side</dd></div>
+      <div><dt>Extras</dt><dd>Mandir, wash area, guest WC</dd></div>
+      <div><dt>Access</dt><dd>Lift and stairs</dd></div>
+    </dl>
+    <button class="btn dark" type="button" id="share">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6"/></svg>
+      <span>Send this page to family</span>
+    </button>
+  </section>
+
+  <section class="screen split place" id="place">
+    <div class="words">
+      <h2>TDI, Sector 89</h2>
+      <p>Jay shares the exact spot when you book a visit.</p>
+      <a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=TDI+City+Sector+89+Faridabad" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <iframe loading="lazy" src="https://www.google.com/maps?q=Sector+89,+Faridabad,+Haryana&amp;z=14&amp;output=embed" title="Map of Sector 89, Faridabad" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <section class="screen grow visit" id="visit">
+    <div class="visit-pic"><img loading="lazy" src="img/visit.webp" alt=""></div>
+    <form id="form" novalidate>
+      <h2>Book a site visit</h2>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+        <p class="err" id="name-err" hidden>Please enter your name.</p>
+      </div>
+      <fieldset>
+        <legend>How would you like to see it?</legend>
+        <label class="pick"><input type="radio" name="how" value="Site visit" checked><span>At the site</span></label>
+        <label class="pick"><input type="radio" name="how" value="Video call"><span>On a video call</span></label>
+      </fieldset>
+      <div class="field">
+        <label for="day">Day</label>
+        <input id="day" name="day" type="date" required aria-describedby="day-err">
+        <p class="err" id="day-err" hidden>Please choose today or a later day.</p>
+      </div>
+      <fieldset>
+        <legend>Time</legend>
+        <label class="pick"><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+        <label class="pick"><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+        <label class="pick"><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+      </fieldset>
+      <button class="btn gold" type="submit">Continue on WhatsApp</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p class="who"><b>Jay Chaudhary</b><a href="tel:+918800104480">88001 04480</a> <a href="tel:+919953321355">99533 21355</a> <a href="https://www.instagram.com/faridabad_realestate_1/" target="_blank" rel="noopener">Instagram</a></p>
+  <p class="small">RERA number: Jay to confirm. 3D views are computer images based on the architect's plan and site video. Furniture, finishes and the view outside may differ. Page by <a href="https://friskydesigns.com/" target="_blank" rel="noopener">Frisky Designs</a>.</p>
+</footer>
+
+<nav class="bar" aria-label="Contact">
+  <a href="tel:+918800104480"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3Z"/></svg>Call</a>
+  <a href="https://wa.me/918800104480?text=Hi%20Jay%2C%20I%20saw%20the%204%20BHK%20floor%20in%20TDI%2C%20Sector%2089.%20Please%20share%20the%20details."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.8L4 20Z"/></svg>WhatsApp</a>
+  <a class="gold" href="#visit">Book a visit</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
