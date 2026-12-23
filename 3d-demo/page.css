@@ -1,0 +1,51 @@
+/* Property page: film, look-around tour, plan */
+.film h1 { font-size: clamp(40px, 11.5vw, 92px); line-height: 1; letter-spacing: -.02em; text-wrap: balance; }
+.film .cover .tag { left: 12px; right: auto; }
+.playbtn .pause, .playbtn.playing .play { display: none; }
+.playbtn.playing .pause { display: inline; stroke-width: 2.4; }
+
+.tour { background: #8c8378; color: #fff; isolation: isolate; user-select: none; -webkit-user-select: none; }
+.tour canvas { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
+.tour canvas:active { cursor: grabbing; }
+.tour canvas:focus-visible { outline-offset: -5px; }
+.tour::before { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: linear-gradient(rgb(14 19 28 / .74), transparent 24%), linear-gradient(transparent 76%, rgb(14 19 28 / .8)); }
+.tour-head { position: absolute; left: var(--pad); right: 128px; top: 16px; pointer-events: none; }
+.tour-head p { margin-top: 4px; font-size: 16px; line-height: 1.35; text-wrap: pretty; }
+.spots { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.spot { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 64px; padding: 4px; border: 0; background: none; color: #fff; font: 600 15px/1.2 var(--text); white-space: nowrap; cursor: pointer; pointer-events: auto; }
+.spot i { display: block; width: 58px; height: 25px; border: 4px solid var(--gold); border-radius: 50%; background: rgb(220 182 98 / .32); box-shadow: 0 1px 8px rgb(0 0 0 / .45); transition: transform .2s; }
+.spot:hover i { transform: scale(1.14); }
+.spot span { padding: 3px 9px; border-radius: 2px; background: rgb(20 27 38 / .82); }
+.map { position: absolute; right: 14px; top: 14px; width: 104px; padding: 5px; border-radius: 3px; background: rgb(244 238 227 / .93); }
+.map svg { width: 100%; height: auto; overflow: visible; }
+.room { fill: #fffdf8; } .out { fill: #d9c9a8; } .wall { fill: var(--ink); } .pane { fill: #7fb0c4; }
+.map circle { fill: #fff; stroke: var(--gold-deep); stroke-width: .2; cursor: pointer; }
+.map circle.on { fill: var(--gold-deep); r: .62px; }
+.map .cone { fill: rgb(201 148 45 / .5); stroke: none; }
+.hint { position: absolute; left: 50%; bottom: 86px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 8px 14px; border-radius: 2px; background: rgb(20 27 38 / .84); font-size: 15px; font-weight: 600; text-align: center; pointer-events: none; transition: opacity .4s; }
+.hint.gone { opacity: 0; }
+.rooms { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 14px var(--pad) 16px; overflow-x: auto; scrollbar-width: none; }
+.rooms::-webkit-scrollbar { display: none; }
+.rooms button { flex: none; min-height: 44px; padding: 8px 14px; border: 1px solid rgb(255 255 255 / .6); border-radius: 2px; background: rgb(14 19 28 / .55); color: #fff; font: 600 15px var(--text); cursor: pointer; }
+.rooms button[aria-current] { background: var(--foil); border-color: transparent; color: var(--navy); }
+.tour-load { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 10px 16px; border-radius: 2px; background: rgb(20 27 38 / .84); font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .2s .25s; }
+.tour.loading .tour-load { opacity: 1; }
+.tour.flat::after { content: ""; }
+
+#drawing { flex: 1; min-height: 0; }
+#drawing svg { width: 100%; height: 100%; }
+.plan text { font: 600 .52px var(--text); text-anchor: middle; fill: var(--ink); }
+.plan .dim { font-weight: 400; font-size: .46px; fill: var(--ink-soft); }
+#big svg { display: block; width: 100%; height: 100%; max-width: none; }
+.real .cover video { object-position: 50% 60%; }
+
+@media (min-width: 900px) {
+  #drawing { height: 100%; }
+  .tour-head { top: 34px; right: 340px; }
+  .tour-head p { font-size: 20px; margin-top: 8px; }
+  .map { top: 24px; right: var(--pad); width: 190px; padding: 9px; }
+  .rooms { padding-bottom: 28px; flex-wrap: wrap; }
+  .hint { bottom: 96px; font-size: 16px; }
+  .film .video-text { max-width: calc(var(--pad) + 40em); }
+  .spot { font-size: 16px; } .spot i { width: 78px; height: 30px; }
+}

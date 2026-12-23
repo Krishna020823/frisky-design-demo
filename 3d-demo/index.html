@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D home walkthrough demo | Frisky Designs</title>
+<meta name="description" content="Walk through a 4 BHK home in your browser. A 3D walkthrough demo by Frisky Designs.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141b26">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://friskydesigns.com/3d-demo/">
+<meta property="og:title" content="3D home walkthrough demo">
+<meta property="og:description" content="Walk through every room of a 4 BHK home in your browser.">
+<meta property="og:image" content="https://friskydesigns.com/3d-demo/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/png" href="/assets/favicon-black.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="/"><span>Frisky Designs</span></a>
+  <nav aria-label="Page sections"><a href="#walk">Look around</a><a href="#yours">Get yours</a></nav>
+  <span class="draft">3D demo</span>
+  <a class="btn gold topbook" href="https://wa.me/917017306096?text=Hi%2C%20I%20saw%20your%203D%20walkthrough%20demo.%20I%20want%20one%20for%20my%20property.">Ask on WhatsApp</a>
+</header>
+
+<main>
+  <section class="screen video film" id="home">
+    <img class="floor" src="img/backdrop.webp" alt="">
+    <div class="cover"><img src="img/hero.webp" alt="3D view of a drawing room, with sofas, marble tables and a balcony window"></div>
+    <div class="video-text">
+      <h1>Come in and walk around</h1>
+      <p>A 4 BHK home in 3D. It opens in the browser, on a phone or a laptop.</p>
+      <a class="btn gold" href="#walk">Look around</a>
+    </div>
+  </section>
+
+  <section class="screen tour" id="walk" aria-label="Look around the home">
+    <canvas tabindex="0" role="img" aria-label="360 degree view of the room. Drag, or use the left and right arrow keys, to look around."></canvas>
+    <div class="spots"></div>
+    <div class="tour-head"><h2 id="stopname">Entrance</h2><p id="stopline" role="status"></p></div>
+    <div class="map"></div>
+    <p class="hint" id="hint">Drag to look around. Tap a gold circle to move.</p>
+    <div class="rooms" id="rooms" role="group" aria-label="Go to a room"></div>
+    <p class="tour-load">Loading the room</p>
+  </section>
+
+  <section class="screen video" id="yours">
+    <img class="floor" loading="lazy" src="img/backdrop.webp" alt="">
+    <div class="cover"><img loading="lazy" src="img/visit.webp" alt="3D view of a seating area beside a balcony"></div>
+    <div class="video-text">
+      <h2>Want this for your property?</h2>
+      <p>Send us the floor plan. We build the rooms in 3D and give you a link to share with buyers.</p>
+      <a class="btn gold" href="https://wa.me/917017306096?text=Hi%2C%20I%20saw%20your%203D%20walkthrough%20demo.%20I%20want%20one%20for%20my%20property.">Ask on WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="who"><b>Frisky Designs</b><a href="tel:+917017306096">70173 06096</a> <a href="/portfolio/">See our work</a></p>
+  <p class="small">This is a demo, not a property for sale. The views are computer images, and the furniture, finishes and surroundings are illustrative.</p>
+</footer>
+
+<nav class="bar" aria-label="Contact">
+  <a href="tel:+917017306096">Call</a>
+  <a href="#walk">Look around</a>
+  <a class="gold" href="https://wa.me/917017306096?text=Hi%2C%20I%20saw%20your%203D%20walkthrough%20demo.%20I%20want%20one%20for%20my%20property.">WhatsApp</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
